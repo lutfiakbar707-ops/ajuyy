@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maaf Ya Sayangku Azzura 💔➡️❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+        }
+
+        /* Animasi hati background */
+        .hearts {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            color: #ff69b4;
+            font-size: 20px;
+            animation: float 6s infinite linear;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100px) rotate(360deg); opacity: 0; }
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 30px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 500px;
+            position: relative;
+            z-index: 10;
+            backdrop-filter: blur(10px);
+        }
+
+        .emoji {
+            font-size: 80px;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-20px); }
+            60% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            color: #e91e63;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #ff69b4;
+            font-size: 18px;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .message {
+            color: #333;
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 30px;
+            font-weight: 400;
+        }
+
+        .reasons {
+            background: linear-gradient(45deg, #ffeaa7, #fab1a0);
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px 0;
+            list-style: none;
+        }
+
+        .reasons li {
+            font-size: 15px;
+            margin: 10px 0;
+            padding-left: 30px;
+            position: relative;
+            color: #2d3436;
+        }
+
+        .reasons li::before {
+            content: "💔";
+            position: absolute;
+            left: 0;
+        }
+
+        .promise {
+            background: linear-gradient(45deg, #a8e6cf, #dcedc1);
+            padding: 20px;
+            border-radius: 20px;
+            margin: 20px 0;
+            font-weight: 600;
+            color: #00b894;
+        }
+
+        .btn-maaf {
+            background: linear-gradient(45deg, #e91e63, #ff69b4);
+            color: white;
+            border: none;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 10px 20px rgba(233, 30, 99, 0.3);
+            margin: 10px;
+        }
+
+        .btn-maaf:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(233, 30, 99, 0.4);
+        }
+
+        .btn-confetti {
+            background: linear-gradient(45deg, #00b894, #00cec9);
+            color: white;
+        }
+
+        .audio-btn {
+            background: #fdcb6e;
+            color: #2d3436;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 10px;
+            transition: all 0.3s;
+        }
+
+        .audio-btn:hover {
+            background: #e17055;
+            color: white;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                margin: 20px;
+                padding: 30px 20px;
+            }
+            .emoji { font-size: 60px; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="hearts" id="hearts"></div>
+    
+    <div class="container">
+        <div class="emoji">😭💔➡️😍❤️</div>
+        <h1>Azzura Sayangkuuu! 🥺</h1>
+        <p class="subtitle">Maaf banget ya pacarku yang paling cantik di dunia ini! 😔</p>
+        
+        <div class="message">
+            Aku tahu aku salah banget ayy. Kamu marah itu wajar banget, 
+           😭 Tapi tolong maafin aku ya?
+        </div>
+
+        <ul class="reasons">
+            <li>Aku janji gak bakal ngulangin lagi!</li>
+            <li>Aku kangen banget peluk kamu 🥺</li>
+            <li>Kamu nomor 1 di hatiku selamanya ❤️</li>
+        </ul>
+
+        <div class="promise">
+            💕 <strong>PROMISE:</strong> Aku bakal jadi pacar terbaik buat Azzura selamanya! 💕
+        </div>
+
+        <br>
+        <button class="btn-maaf" onclick="showConfetti()">Aku Maafin Kamu! ❤️</button>
+        <button class="btn-maaf btn-confetti" onclick="playMusic()">Dengerin Lagu Cinta Kita 🎵</button>
+        <br>
+        <button class="audio-btn" onclick="toggleHearts()">Lebih Banyak Hati 💖</button>
+    </div>
+
+    <audio id="loveSong" loop>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-05.wav" type="audio/wav">
+        <!-- Ganti dengan link lagu cinta favorit kalian, atau hapus audio tag jika tidak mau -->
+    </audio>
+
+    <script>
+        // Buat hati jatuh
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = ['💖', '💕', '💗', '💓', '❤️'][Math.floor(Math.random() * 5)];
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 3 + 4) + 's';
+            document.getElementById('hearts').appendChild(heart);
+            
+            setTimeout(() => {
+                heart.remove();
+            }, 7000);
+        }
+
+        setInterval(createHeart, 300);
+
+        // Confetti effect
+        function showConfetti() {
+            for(let i = 0; i < 100; i++) {
+                setTimeout(() => {
+                    const confetti = document.createElement('div');
+                    confetti.innerHTML = ['🎉', '✨', '💖', '🌟', '🎊'][Math.floor(Math.random() * 5)];
+                    confetti.style.position = 'fixed';
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.top = Math.random() * 100 + 'vh';
+                    confetti.style.fontSize = '20px';
+                    confetti.style.pointerEvents = 'none';
+                    confetti.style.zIndex = '1000';
+                    confetti.style.animation = 'float 3s linear forwards';
+                    document.body.appendChild(confetti);
+                    
+                    setTimeout(() => confetti.remove(), 3000);
+                }, i * 20);
+            }
+            
+            // Tambah pesan manis
+            alert('YAYYY! Azzura maafin aku! Aku sayang banget kamuuuu 😍❤️\n\nSekarang peluk yuk! 🥰');
+        }
+
+        // Musik
+        function playMusic() {
+            const audio = document.getElementById('loveSong');
+            audio.play().catch(e => console.log('Audio tidak support'));
+        }
+
+        // Toggle hearts
+        function toggleHearts() {
+            const hearts = document.getElementById('hearts');
+            hearts.style.transform = hearts.style.transform ? '' : 'scale(1.5)';
+        }
+
+        // Mobile friendly
+        document.addEventListener('touchstart', function(){}, true);
+    </script>
+</body>
+</html>
